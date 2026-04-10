@@ -2,7 +2,7 @@ from datetime import datetime
 
 from sqlalchemy.orm import Session
 
-from backend.models.models import Consumption, Ingredient, InventoryMovement, Purchase, PurchaseDetail, Recipe
+from models.models import Consumption, Ingredient, InventoryMovement, Purchase, PurchaseDetail, Recipe
 
 
 def add_movement(db: Session, ingrediente_id: int, tipo: str, cantidad: float, referencia: str):

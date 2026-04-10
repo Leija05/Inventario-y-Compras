@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from backend.database.session import get_db
-from backend.models.models import Purchase, Supplier
-from backend.routers.deps import get_current_user
-from backend.schemas.schemas import SupplierCreate, SupplierOut
+from database.session import get_db
+from models.models import Purchase, Supplier
+from routers.deps import get_current_user
+from schemas.schemas import SupplierCreate, SupplierOut
 
 router = APIRouter(prefix="/api/suppliers", tags=["Proveedores"])
 

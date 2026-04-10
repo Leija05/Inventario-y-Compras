@@ -3,10 +3,10 @@ from datetime import date
 
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.database.session import Base, SessionLocal, engine
-from backend.models.models import License, User
-from backend.routers import auth, consumption, ingredients, licenses, purchases, recipes, reports, suppliers, system
-from backend.services.security import hash_password
+from database.session import Base, SessionLocal, engine
+from models.models import License, User
+from routers import auth, consumption, ingredients, licenses, purchases, recipes, reports, suppliers, system
+from services.security import hash_password
 
 app = FastAPI(title="Sistema de Control de Inventario y Compras", version="1.0.0")
 

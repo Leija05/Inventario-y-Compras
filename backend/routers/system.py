@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from backend.database.session import get_db
-from backend.routers.deps import get_current_user, require_roles
-from backend.services.backup_service import create_backup, restore_backup
+from database.session import get_db
+from routers.deps import get_current_user, require_roles
+from services.backup_service import create_backup, restore_backup
 
 router = APIRouter(prefix="/api/system", tags=["Sistema"])
 

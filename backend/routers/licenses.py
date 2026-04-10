@@ -1,11 +1,11 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from backend.database.session import get_db
-from backend.models.models import License
-from backend.routers.deps import require_roles
-from backend.schemas.schemas import LicenseCreate, LicenseOut
-from backend.services.license_service import check_license
+from database.session import get_db
+from models.models import License
+from routers.deps import require_roles
+from schemas.schemas import LicenseCreate, LicenseOut
+from services.license_service import check_license
 
 router = APIRouter(prefix="/api/licenses", tags=["Licencias"])
 

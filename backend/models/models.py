@@ -12,7 +12,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.orm import relationship
 
-from backend.database.session import Base
+from database.session import Base
 
 
 class User(Base):

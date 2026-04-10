@@ -3,7 +3,7 @@ from datetime import date
 from fastapi import HTTPException
 from sqlalchemy.orm import Session
 
-from backend.models.models import License
+from models.models import License
 
 
 def check_license(db: Session):

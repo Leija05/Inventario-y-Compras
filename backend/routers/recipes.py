@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from backend.database.session import get_db
-from backend.models.models import Recipe, RecipeDetail
-from backend.routers.deps import get_current_user
-from backend.schemas.schemas import RecipeCreate
+from database.session import get_db
+from models.models import Recipe, RecipeDetail
+from routers.deps import get_current_user
+from schemas.schemas import RecipeCreate
 
 router = APIRouter(prefix="/api/recipes", tags=["Recetas"])
 

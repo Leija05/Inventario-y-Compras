@@ -3,7 +3,7 @@ from datetime import date, datetime
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
-from backend.models.models import Consumption, DailyExpense, Ingredient, InventoryMovement, Purchase, PurchaseDetail, Recipe
+from models.models import Consumption, DailyExpense, Ingredient, InventoryMovement, Purchase, PurchaseDetail, Recipe
 
 
 def dashboard_metrics(db: Session):

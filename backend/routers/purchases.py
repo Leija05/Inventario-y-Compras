@@ -1,11 +1,11 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 
-from backend.database.session import get_db
-from backend.models.models import Purchase
-from backend.routers.deps import get_current_user, require_roles
-from backend.schemas.schemas import PurchaseCreate
-from backend.services.inventory_service import apply_purchase
+from database.session import get_db
+from models.models import Purchase
+from routers.deps import get_current_user, require_roles
+from schemas.schemas import PurchaseCreate
+from services.inventory_service import apply_purchase
 
 router = APIRouter(prefix="/api/purchases", tags=["Compras"])
 

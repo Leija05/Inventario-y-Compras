@@ -8,9 +8,9 @@ from reportlab.pdfgen import canvas
 from sqlalchemy.orm import Session
 import pandas as pd
 
-from backend.database.session import get_db
-from backend.routers.deps import get_current_user
-from backend.services.report_service import (
+from database.session import get_db
+from routers.deps import get_current_user
+from services.report_service import (
     active_alerts,
     costs_summary,
     dashboard_metrics,
